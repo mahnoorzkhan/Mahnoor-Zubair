@@ -1,0 +1,1628 @@
+{
+  "ownerClaimed": false,
+  "users": [
+    {
+      "id": "cust-demo-1",
+      "name": "Ayesha Khan",
+      "email": "ayesha@gulpgiggle.pk",
+      "role": "customer",
+      "phone": "0300-5550101",
+      "address": "House 14-B, Khayaban-e-Ittehad, Phase 6 DHA",
+      "cityZone": "Clifton & Defence (DHA)",
+      "loyaltyPoints": 420,
+      "dietaryProfile": {
+        "age": 25,
+        "preferences": [
+          "Low Sugar",
+          "Oat Milk Lover"
+        ],
+        "allergies": [
+          "Nuts"
+        ],
+        "healthNotes": "Prefers under 100mg caffeine after 5 PM"
+      },
+      "isDemoAccount": true,
+      "createdAt": "2026-11-08T03:19:08.134Z"
+    },
+    {
+      "id": "cust-demo-2",
+      "name": "Zainab Tariq",
+      "email": "zainab@gulpgiggle.pk",
+      "role": "customer",
+      "phone": "0321-5550192",
+      "address": "Flat 402, Blossom Residency, Block 13-D, Gulshan",
+      "cityZone": "Gulshan-e-Iqbal",
+      "loyaltyPoints": 260,
+      "dietaryProfile": {
+        "age": 29,
+        "preferences": [
+          "Dairy-Free",
+          "Vegan"
+        ],
+        "allergies": [
+          "Dairy"
+        ],
+        "healthNotes": "Lactose intolerant"
+      },
+      "isDemoAccount": true,
+      "createdAt": "2026-11-14T19:19:08.134Z"
+    }
+  ],
+  "menu": [
+    {
+      "id": "drink-pink-unicorn",
+      "name": "Pink Unicorn Rose Cloud Latte",
+      "subtitle": "Signature Strawberry Rose Microfoam",
+      "category": "Signature Lattes",
+      "description": "Velvety Korean strawberry puree layered with chilled milk, a gentle single-origin espresso kiss, and airy rose petal microfoam.",
+      "basePricePkr": 980,
+      "costPkr": 310,
+      "imageUrl": "/src/assets/images/drink_pink_unicorn_latte_1795835290264.jpg",
+      "accentColor": "#F4A7C1",
+      "calories": 230,
+      "sugarGrams": 18,
+      "caffeineMg": 65,
+      "proteinGrams": 7,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Signature",
+        "Low Caffeine"
+      ],
+      "ingredients": [
+        "Single-Origin Arabica Espresso",
+        "Korean Strawberry Reduction",
+        "Damask Rosewater",
+        "Velvet Milk Foam",
+        "Dried Rose Petals"
+      ],
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "drink-lavender-cloud",
+      "name": "Lavender Taro Cloud Espresso",
+      "subtitle": "Ube Cream & Double Ristretto",
+      "category": "Signature Lattes",
+      "description": "Dreamy purple taro ube cream whipped with French lavender mist over chilled milk and double ristretto espresso.",
+      "basePricePkr": 1050,
+      "costPkr": 340,
+      "imageUrl": "/src/assets/images/drink_lavender_cloud_1795835290759.jpg",
+      "accentColor": "#C5B4E3",
+      "calories": 255,
+      "sugarGrams": 19,
+      "caffeineMg": 120,
+      "proteinGrams": 6,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Antioxidant-Rich"
+      ],
+      "ingredients": [
+        "Double Ristretto Espresso",
+        "Purple Taro Ube Puree",
+        "Culinary Lavender",
+        "Steamed/Chilled Milk",
+        "Vanilla Bean Whip"
+      ],
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "drink-peach-fizz",
+      "name": "Peach Blossom Yuzu Fizz",
+      "subtitle": "Sparkling Iced Botanical Cooler",
+      "category": "Iced Refreshers",
+      "description": "Sun-ripened white peach nectar muddled with Korean yuzu citrus, sparkling mineral water, and garden mint.",
+      "basePricePkr": 840,
+      "costPkr": 245,
+      "imageUrl": "/src/assets/images/drink_peach_fizz_1795835290298.jpg",
+      "accentColor": "#F9C5A7",
+      "calories": 120,
+      "sugarGrams": 16,
+      "caffeineMg": 0,
+      "proteinGrams": 1,
+      "allergens": [],
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free",
+        "Caffeine-Free",
+        "Gluten-Free"
+      ],
+      "ingredients": [
+        "White Peach Compote",
+        "Jeju Yuzu Citrus",
+        "Sparkling Spring Water",
+        "Fresh Mint Leaves",
+        "Edible Sakura Blossom"
+      ],
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "drink-soft-mocha",
+      "name": "Soft Mocha Velvet Cocoa",
+      "subtitle": "Belgian 70% Dark Chocolate & Espresso",
+      "category": "Hot Chocolate",
+      "description": "Silky Belgian dark chocolate melted into double-shot espresso and crowned with toasted marshmallow vanilla cloud foam.",
+      "basePricePkr": 1090,
+      "costPkr": 365,
+      "imageUrl": "/src/assets/images/drink_soft_mocha_1795835290381.jpg",
+      "accentColor": "#A98279",
+      "calories": 310,
+      "sugarGrams": 22,
+      "caffeineMg": 110,
+      "proteinGrams": 9,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Rich Cocoa"
+      ],
+      "ingredients": [
+        "70% Belgian Dark Chocolate",
+        "Arabica Espresso",
+        "Vanilla Bean Cloud Cream",
+        "Dutch Cocoa Dusting",
+        "Steamed Milk"
+      ],
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "drink-strawberry-boba-shake",
+      "name": "Sakura Strawberry Pearl Shake",
+      "subtitle": "Creamy Milkshake with Brown Sugar Boba",
+      "category": "Milkshakes",
+      "description": "Hand-spun strawberry cream gelato blended with fresh milk, chewy brown sugar tapioca pearls, and whipped cloud crown.",
+      "basePricePkr": 1180,
+      "costPkr": 390,
+      "imageUrl": "/src/assets/images/drink_boba_milkshake_1795835290417.jpg",
+      "accentColor": "#F39CB8",
+      "calories": 420,
+      "sugarGrams": 34,
+      "caffeineMg": 0,
+      "proteinGrams": 8,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Caffeine-Free",
+        "Dessert Drink"
+      ],
+      "ingredients": [
+        "Strawberry Gelato Base",
+        "Brown Sugar Tapioca Boba",
+        "Whipped Cream",
+        "Freeze-Dried Strawberry",
+        "Fresh Milk"
+      ],
+      "available": true,
+      "featured": true
+    },
+    {
+      "id": "drink-seoul-einspanner",
+      "name": "Seoul Einspänner Cloud Coffee",
+      "subtitle": "Cold Brew Topped with Salted Vanilla Cream",
+      "category": "Coffee & Espresso",
+      "description": "18-hour slow-steeped Ethiopian cold brew crowned with thick, lightly salted Madagascar vanilla cream.",
+      "basePricePkr": 920,
+      "costPkr": 270,
+      "accentColor": "#9E786F",
+      "calories": 185,
+      "sugarGrams": 11,
+      "caffeineMg": 165,
+      "proteinGrams": 3,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Low Sugar",
+        "High Caffeine",
+        "Keto-Friendly (0% Sugar)"
+      ],
+      "ingredients": [
+        "18h Ethiopian Cold Brew",
+        "Salted Sweet Cream",
+        "Madagascar Vanilla Bean",
+        "Pink Himalayan Salt Pinch"
+      ],
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "drink-matcha-berry",
+      "name": "Blush Berry Uji Matcha Latte",
+      "subtitle": "Ceremonial Matcha & Strawberry Silk",
+      "category": "Signature Lattes",
+      "description": "First-harvest Uji matcha hand-whisked over crushed strawberry compote and creamy oat or dairy milk.",
+      "basePricePkr": 1120,
+      "costPkr": 380,
+      "accentColor": "#B8D4B8",
+      "calories": 210,
+      "sugarGrams": 15,
+      "caffeineMg": 75,
+      "proteinGrams": 6,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Antioxidant-Rich",
+        "Vegetarian",
+        "Natural Energy"
+      ],
+      "ingredients": [
+        "Ceremonial Uji Matcha",
+        "Strawberry Puree",
+        "Chilled Milk",
+        "Raw Cane Mist"
+      ],
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "drink-white-mocha-dream",
+      "name": "White Velvet Caramel Macchiato",
+      "subtitle": "Silky White Cocoa & Espresso Drizzle",
+      "category": "Coffee & Espresso",
+      "description": "Smooth white chocolate ganache swirled with double espresso and house-made burnt caramel ribbons.",
+      "basePricePkr": 960,
+      "costPkr": 295,
+      "accentColor": "#EBD3C5",
+      "calories": 275,
+      "sugarGrams": 24,
+      "caffeineMg": 115,
+      "proteinGrams": 8,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "ingredients": [
+        "White Chocolate Ganache",
+        "Double Espresso",
+        "Salted Caramel Drizzle",
+        "Microfoamed Milk"
+      ],
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "drink-ruby-hot-choc",
+      "name": "Ruby Berry Pink Hot Chocolate",
+      "subtitle": "Rare Ruby Cocoa & Raspberry Swirl",
+      "category": "Hot Chocolate",
+      "description": "Naturally pink ruby cacao melted with steamed milk, raspberry velvet, and a dusting of freeze-dried berries.",
+      "basePricePkr": 1150,
+      "costPkr": 410,
+      "accentColor": "#E994B0",
+      "calories": 295,
+      "sugarGrams": 23,
+      "caffeineMg": 12,
+      "proteinGrams": 8,
+      "allergens": [
+        "Dairy"
+      ],
+      "dietaryTags": [
+        "Caffeine-Free Friendly",
+        "Vegetarian"
+      ],
+      "ingredients": [
+        "Callebaut Ruby Cacao",
+        "Raspberry Reduction",
+        "Steamed Milk",
+        "Berry Dust"
+      ],
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "drink-biscoff-mocha-shake",
+      "name": "Mocha Lotus Cream Shake",
+      "subtitle": "Caramel Biscuit & Espresso Gelato",
+      "category": "Milkshakes",
+      "description": "Creamy espresso milkshake blended with spiced caramelized biscuit butter and crunchy cookie crumble.",
+      "basePricePkr": 1240,
+      "costPkr": 420,
+      "accentColor": "#C99E86",
+      "calories": 460,
+      "sugarGrams": 36,
+      "caffeineMg": 70,
+      "proteinGrams": 9,
+      "allergens": [
+        "Dairy",
+        "Gluten",
+        "Soy"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Indulgent"
+      ],
+      "ingredients": [
+        "Vanilla Gelato",
+        "Espresso Shot",
+        "Caramelized Biscuit Spread",
+        "Cookie Crumble"
+      ],
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "drink-lychee-lavender-ade",
+      "name": "Lychee Lavender Sparkle Ade",
+      "subtitle": "Zero-Dairy Botanical Refresher",
+      "category": "Iced Refreshers",
+      "description": "Fragrant lychee juice balanced with calming lavender infusion, lemon zest, and crystal-clear sparkling soda.",
+      "basePricePkr": 790,
+      "costPkr": 215,
+      "accentColor": "#D6C4EC",
+      "calories": 105,
+      "sugarGrams": 14,
+      "caffeineMg": 0,
+      "proteinGrams": 0,
+      "allergens": [],
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free",
+        "Caffeine-Free",
+        "Gluten-Free",
+        "Low Calorie"
+      ],
+      "ingredients": [
+        "Lychee Nectar",
+        "Lavender Tea Infusion",
+        "Lemon Juice",
+        "Sparkling Water"
+      ],
+      "available": true,
+      "featured": false
+    },
+    {
+      "id": "drink-oat-americano",
+      "name": "iced Honey Oat Americano",
+      "subtitle": "Crisp Espresso & Wildflower Honey",
+      "category": "Coffee & Espresso",
+      "description": "Clean double-shot Pakistani-roasted Arabica over crystal ice with wildflower honey and a splash of creamy oat milk.",
+      "basePricePkr": 760,
+      "costPkr": 210,
+      "accentColor": "#B59B8F",
+      "calories": 95,
+      "sugarGrams": 8,
+      "caffeineMg": 145,
+      "proteinGrams": 2,
+      "allergens": [],
+      "dietaryTags": [
+        "Dairy-Free",
+        "Low Calorie",
+        "Low Sugar"
+      ],
+      "ingredients": [
+        "Double Espresso",
+        "Wildflower Honey",
+        "Oat Milk Splash",
+        "Filtered Ice"
+      ],
+      "available": true,
+      "featured": false
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp-owner",
+      "name": "Mahnoor Zubair",
+      "email": "owner@gulpgiggle.pk",
+      "role": "owner",
+      "department": "Executive",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "09:00 - 18:00",
+      "monthlySalaryPkr": 0,
+      "ordersTaken": 14,
+      "ordersCompleted": 14,
+      "ordersCancelled": 0,
+      "ordersRejected": 0,
+      "ordersPending": 0,
+      "orderAccuracyPct": 100,
+      "avgHandlingMinutes": 3.1,
+      "customerRating": 5,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-gm",
+      "name": "Hamza Siddiqui",
+      "email": "gm@gulpgiggle.pk",
+      "role": "general_manager",
+      "department": "Executive",
+      "supervisorId": "emp-owner",
+      "supervisorName": "Mahnoor Zubair",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "09:00 - 18:00",
+      "monthlySalaryPkr": 240000,
+      "ordersTaken": 28,
+      "ordersCompleted": 27,
+      "ordersCancelled": 1,
+      "ordersRejected": 0,
+      "ordersPending": 0,
+      "orderAccuracyPct": 98.5,
+      "avgHandlingMinutes": 3.4,
+      "customerRating": 4.9,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-ops",
+      "name": "Sana Mir",
+      "email": "ops@gulpgiggle.pk",
+      "role": "operations_manager",
+      "department": "Operations",
+      "supervisorId": "emp-gm",
+      "supervisorName": "Hamza Siddiqui",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "10:00 - 19:00",
+      "monthlySalaryPkr": 165000,
+      "ordersTaken": 62,
+      "ordersCompleted": 59,
+      "ordersCancelled": 2,
+      "ordersRejected": 0,
+      "ordersPending": 1,
+      "orderAccuracyPct": 98.1,
+      "avgHandlingMinutes": 3.6,
+      "customerRating": 4.85,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-hr",
+      "name": "Hira Fatima",
+      "email": "hr@gulpgiggle.pk",
+      "role": "hr_manager",
+      "department": "HR",
+      "supervisorId": "emp-gm",
+      "supervisorName": "Hamza Siddiqui",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "09:30 - 17:30",
+      "monthlySalaryPkr": 145000,
+      "ordersTaken": 12,
+      "ordersCompleted": 12,
+      "ordersCancelled": 0,
+      "ordersRejected": 0,
+      "ordersPending": 0,
+      "orderAccuracyPct": 99,
+      "avgHandlingMinutes": 4,
+      "customerRating": 4.9,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-fin",
+      "name": "Bilal Qureshi",
+      "email": "finance@gulpgiggle.pk",
+      "role": "finance_manager",
+      "department": "Finance",
+      "supervisorId": "emp-owner",
+      "supervisorName": "Mahnoor Zubair",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "09:00 - 17:30",
+      "monthlySalaryPkr": 175000,
+      "ordersTaken": 8,
+      "ordersCompleted": 8,
+      "ordersCancelled": 0,
+      "ordersRejected": 0,
+      "ordersPending": 0,
+      "orderAccuracyPct": 100,
+      "avgHandlingMinutes": 3.8,
+      "customerRating": 4.9,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-mkt",
+      "name": "Alina Raza",
+      "email": "marketing@gulpgiggle.pk",
+      "role": "marketing_manager",
+      "department": "Marketing",
+      "supervisorId": "emp-gm",
+      "supervisorName": "Hamza Siddiqui",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "10:00 - 18:30",
+      "monthlySalaryPkr": 150000,
+      "ordersTaken": 16,
+      "ordersCompleted": 16,
+      "ordersCancelled": 0,
+      "ordersRejected": 0,
+      "ordersPending": 0,
+      "orderAccuracyPct": 98.8,
+      "avgHandlingMinutes": 3.7,
+      "customerRating": 4.95,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-sup-1",
+      "name": "Usman Farooq",
+      "email": "supervisor@gulpgiggle.pk",
+      "role": "supervisor",
+      "department": "Barista",
+      "supervisorId": "emp-ops",
+      "supervisorName": "Sana Mir",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "12:00 - 21:00",
+      "monthlySalaryPkr": 95000,
+      "ordersTaken": 148,
+      "ordersCompleted": 141,
+      "ordersCancelled": 3,
+      "ordersRejected": 1,
+      "ordersPending": 3,
+      "orderAccuracyPct": 97.6,
+      "avgHandlingMinutes": 3.9,
+      "customerRating": 4.88,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-bar-1",
+      "name": "Laiba Noor",
+      "email": "laiba@gulpgiggle.pk",
+      "role": "employee",
+      "department": "Barista",
+      "supervisorId": "emp-sup-1",
+      "supervisorName": "Usman Farooq",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "12:00 - 21:00",
+      "monthlySalaryPkr": 62000,
+      "ordersTaken": 194,
+      "ordersCompleted": 186,
+      "ordersCancelled": 4,
+      "ordersRejected": 1,
+      "ordersPending": 3,
+      "orderAccuracyPct": 98.4,
+      "avgHandlingMinutes": 3.5,
+      "customerRating": 4.94,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-bar-2",
+      "name": "Daniyal Ahmed",
+      "email": "daniyal@gulpgiggle.pk",
+      "role": "employee",
+      "department": "Barista",
+      "supervisorId": "emp-sup-1",
+      "supervisorName": "Usman Farooq",
+      "attendanceStatus": "on_shift",
+      "shiftHours": "14:00 - 23:00",
+      "monthlySalaryPkr": 58000,
+      "ordersTaken": 168,
+      "ordersCompleted": 156,
+      "ordersCancelled": 6,
+      "ordersRejected": 2,
+      "ordersPending": 4,
+      "orderAccuracyPct": 95.8,
+      "avgHandlingMinutes": 4.4,
+      "customerRating": 4.72,
+      "isDemoData": true
+    },
+    {
+      "id": "emp-bar-3",
+      "name": "Mehwish Javed",
+      "email": "mehwish@gulpgiggle.pk",
+      "role": "employee",
+      "department": "Barista",
+      "supervisorId": "emp-sup-1",
+      "supervisorName": "Usman Farooq",
+      "attendanceStatus": "break",
+      "shiftHours": "14:00 - 23:00",
+      "monthlySalaryPkr": 60000,
+      "ordersTaken": 142,
+      "ordersCompleted": 135,
+      "ordersCancelled": 4,
+      "ordersRejected": 1,
+      "ordersPending": 2,
+      "orderAccuracyPct": 97.1,
+      "avgHandlingMinutes": 3.8,
+      "customerRating": 4.86,
+      "isDemoData": true
+    }
+  ],
+  "riders": [
+    {
+      "id": "rider-1",
+      "name": "Kamran Ali",
+      "phone": "0312-5550201",
+      "vehicle": "Honda CD-70 Thermal Box #04",
+      "status": "on_delivery",
+      "locationSharingEnabled": true,
+      "currentLocation": {
+        "lat": 24.8415,
+        "lng": 67.0195,
+        "label": "Near Teen Talwar, Clifton"
+      },
+      "deliveriesCompleted": 312,
+      "onTimeRatePct": 96.4,
+      "avgDeliveryMinutes": 22,
+      "rating": 4.92,
+      "activeOrderId": "ord-demo-1002",
+      "isDemoData": true
+    },
+    {
+      "id": "rider-2",
+      "name": "Saad Mahmood",
+      "phone": "0333-5550202",
+      "vehicle": "Suzuki GD-110 Chill Box #07",
+      "status": "available",
+      "locationSharingEnabled": true,
+      "currentLocation": {
+        "lat": 24.8607,
+        "lng": 67.0011,
+        "label": "Cloud Dispatch Hub"
+      },
+      "deliveriesCompleted": 278,
+      "onTimeRatePct": 94.1,
+      "avgDeliveryMinutes": 25,
+      "rating": 4.85,
+      "isDemoData": true
+    },
+    {
+      "id": "rider-3",
+      "name": "Faisal Nadeem",
+      "phone": "0345-5550203",
+      "vehicle": "Electric Scooty Pastel #02",
+      "status": "available",
+      "locationSharingEnabled": false,
+      "currentLocation": {
+        "lat": 24.869,
+        "lng": 67.048,
+        "label": "PECHS Block 2"
+      },
+      "deliveriesCompleted": 196,
+      "onTimeRatePct": 91.8,
+      "avgDeliveryMinutes": 27,
+      "rating": 4.78,
+      "isDemoData": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-demo-1001",
+      "orderNumber": "GG-1001",
+      "customerId": "cust-demo-1",
+      "customerName": "Ayesha Khan",
+      "customerPhone": "0300-5550101",
+      "items": [
+        {
+          "menuItemId": "drink-pink-unicorn",
+          "name": "Pink Unicorn Rose Cloud Latte",
+          "quantity": 2,
+          "unitPricePkr": 1160,
+          "costPkr": 360,
+          "customization": {
+            "size": "Large (500ml)",
+            "temperature": "Iced",
+            "sugarLevel": "50% Half",
+            "milk": "Oat Milk",
+            "flavors": [
+              "Rosewater"
+            ],
+            "toppings": [
+              "Pink Cloud Foam"
+            ]
+          }
+        },
+        {
+          "menuItemId": "drink-soft-mocha",
+          "name": "Soft Mocha Velvet Cocoa",
+          "quantity": 1,
+          "unitPricePkr": 1090,
+          "costPkr": 365,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Hot",
+            "sugarLevel": "75% Standard",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": [
+              "Marshmallow Fluff"
+            ]
+          }
+        }
+      ],
+      "subtotalPkr": 3410,
+      "discountPkr": 341,
+      "deliveryFeePkr": 120,
+      "totalPkr": 3189,
+      "totalCostPkr": 1085,
+      "promoCode": "UNICORN10",
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 32,
+      "paymentMethod": "online_card",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "assignedEmployeeId": "emp-bar-1",
+      "assignedEmployeeName": "Laiba Noor",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.8138,
+          "lng": 67.03,
+          "label": "Phase 6 DHA"
+        },
+        "cityZone": "Clifton & Defence (DHA)",
+        "address": "House 14-B, Khayaban-e-Ittehad, Phase 6 DHA",
+        "riderId": "rider-1",
+        "riderName": "Kamran Ali",
+        "riderLocation": {
+          "lat": 24.8138,
+          "lng": 67.03
+        },
+        "locationSharingEnabled": true,
+        "routeProgress": 100,
+        "distanceKm": 6.2,
+        "estimatedMinutes": 24,
+        "actualMinutes": 21,
+        "deliveredAt": "2026-11-27T05:19:08.134Z",
+        "completionNote": "Delivered chilled with intact foam seal."
+      },
+      "createdAt": "2026-11-27T04:19:08.134Z",
+      "updatedAt": "2026-11-27T05:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1002",
+      "orderNumber": "GG-1002",
+      "customerId": "cust-demo-2",
+      "customerName": "Zainab Tariq",
+      "customerPhone": "0321-5550192",
+      "items": [
+        {
+          "menuItemId": "drink-lavender-cloud",
+          "name": "Lavender Taro Cloud Espresso",
+          "quantity": 1,
+          "unitPricePkr": 1230,
+          "costPkr": 390,
+          "customization": {
+            "size": "Large (500ml)",
+            "temperature": "Iced",
+            "sugarLevel": "50% Half",
+            "milk": "Oat Milk",
+            "flavors": [
+              "Lavender Honey"
+            ],
+            "toppings": []
+          }
+        },
+        {
+          "menuItemId": "drink-peach-fizz",
+          "name": "Peach Blossom Yuzu Fizz",
+          "quantity": 1,
+          "unitPricePkr": 840,
+          "costPkr": 245,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Extra Ice",
+            "sugarLevel": "50% Half",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": [
+              "Jelly Poppers"
+            ]
+          }
+        }
+      ],
+      "subtotalPkr": 2070,
+      "discountPkr": 0,
+      "deliveryFeePkr": 150,
+      "totalPkr": 2220,
+      "totalCostPkr": 635,
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 22,
+      "paymentMethod": "cash_on_delivery",
+      "paymentStatus": "pending_cod",
+      "status": "out_for_delivery",
+      "assignedEmployeeId": "emp-bar-1",
+      "assignedEmployeeName": "Laiba Noor",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.918,
+          "lng": 67.0971,
+          "label": "Gulshan Block 13-D"
+        },
+        "cityZone": "Gulshan-e-Iqbal",
+        "address": "Flat 402, Blossom Residency, Block 13-D, Gulshan",
+        "riderId": "rider-1",
+        "riderName": "Kamran Ali",
+        "riderLocation": {
+          "lat": 24.889,
+          "lng": 67.051,
+          "label": "University Road Corridor"
+        },
+        "locationSharingEnabled": true,
+        "routeProgress": 64,
+        "distanceKm": 9.4,
+        "estimatedMinutes": 12
+      },
+      "createdAt": "2026-11-28T02:43:08.134Z",
+      "updatedAt": "2026-11-28T03:07:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1003",
+      "orderNumber": "GG-1003",
+      "customerId": "cust-demo-1",
+      "customerName": "Ayesha Khan",
+      "customerPhone": "0300-5550101",
+      "items": [
+        {
+          "menuItemId": "drink-strawberry-boba-shake",
+          "name": "Sakura Strawberry Pearl Shake",
+          "quantity": 2,
+          "unitPricePkr": 1180,
+          "costPkr": 390,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Iced",
+            "sugarLevel": "75% Standard",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": [
+              "Brown Sugar Boba",
+              "Whipped Cream"
+            ]
+          }
+        }
+      ],
+      "subtotalPkr": 2360,
+      "discountPkr": 0,
+      "deliveryFeePkr": 120,
+      "totalPkr": 2480,
+      "totalCostPkr": 780,
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 25,
+      "paymentMethod": "raast_wallet",
+      "paymentStatus": "paid",
+      "status": "brewing",
+      "assignedEmployeeId": "emp-bar-2",
+      "assignedEmployeeName": "Daniyal Ahmed",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.8138,
+          "lng": 67.03,
+          "label": "Phase 6 DHA"
+        },
+        "cityZone": "Clifton & Defence (DHA)",
+        "address": "House 14-B, Khayaban-e-Ittehad, Phase 6 DHA",
+        "locationSharingEnabled": false,
+        "routeProgress": 0,
+        "distanceKm": 6.2,
+        "estimatedMinutes": 26
+      },
+      "createdAt": "2026-11-28T03:04:08.134Z",
+      "updatedAt": "2026-11-28T03:13:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1004",
+      "orderNumber": "GG-1004",
+      "customerId": "cust-demo-2",
+      "customerName": "Zainab Tariq",
+      "customerPhone": "0321-5550192",
+      "items": [
+        {
+          "menuItemId": "drink-seoul-einspanner",
+          "name": "Seoul Einspänner Cloud Coffee",
+          "quantity": 3,
+          "unitPricePkr": 920,
+          "costPkr": 270,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Iced",
+            "sugarLevel": "25% Light",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": []
+          }
+        }
+      ],
+      "subtotalPkr": 2760,
+      "discountPkr": 276,
+      "deliveryFeePkr": 120,
+      "totalPkr": 2604,
+      "totalCostPkr": 810,
+      "promoCode": "UNICORN10",
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 26,
+      "paymentMethod": "online_card",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "assignedEmployeeId": "emp-bar-3",
+      "assignedEmployeeName": "Mehwish Javed",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.8719,
+          "lng": 67.0598,
+          "label": "PECHS Block 6"
+        },
+        "cityZone": "PECHS & Bahadurabad",
+        "address": "Suite 12, Sindhi Muslim Housing Society",
+        "riderId": "rider-2",
+        "riderName": "Saad Mahmood",
+        "riderLocation": {
+          "lat": 24.8719,
+          "lng": 67.0598
+        },
+        "locationSharingEnabled": true,
+        "routeProgress": 100,
+        "distanceKm": 4.8,
+        "estimatedMinutes": 19,
+        "actualMinutes": 18,
+        "deliveredAt": "2026-11-26T05:19:08.134Z"
+      },
+      "createdAt": "2026-11-26T04:19:08.134Z",
+      "updatedAt": "2026-11-26T05:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1005",
+      "orderNumber": "GG-1005",
+      "customerId": "cust-demo-1",
+      "customerName": "Ayesha Khan",
+      "customerPhone": "0300-5550101",
+      "items": [
+        {
+          "menuItemId": "drink-matcha-berry",
+          "name": "Blush Berry Uji Matcha Latte",
+          "quantity": 2,
+          "unitPricePkr": 1120,
+          "costPkr": 380,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Iced",
+            "sugarLevel": "50% Half",
+            "milk": "Oat Milk",
+            "flavors": [],
+            "toppings": []
+          }
+        }
+      ],
+      "subtotalPkr": 2240,
+      "discountPkr": 0,
+      "deliveryFeePkr": 120,
+      "totalPkr": 2360,
+      "totalCostPkr": 760,
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 24,
+      "paymentMethod": "cash_on_delivery",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "assignedEmployeeId": "emp-bar-1",
+      "assignedEmployeeName": "Laiba Noor",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.9372,
+          "lng": 67.0394,
+          "label": "North Nazimabad Block H"
+        },
+        "cityZone": "North Nazimabad",
+        "address": "B-88, Block H, North Nazimabad",
+        "riderId": "rider-3",
+        "riderName": "Faisal Nadeem",
+        "riderLocation": {
+          "lat": 24.9372,
+          "lng": 67.0394
+        },
+        "locationSharingEnabled": false,
+        "routeProgress": 100,
+        "distanceKm": 8.7,
+        "estimatedMinutes": 29,
+        "actualMinutes": 35,
+        "isDelayed": true,
+        "deliveredAt": "2026-11-25T00:19:08.134Z"
+      },
+      "createdAt": "2026-11-24T23:19:08.134Z",
+      "updatedAt": "2026-11-25T00:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1006",
+      "orderNumber": "GG-1006",
+      "customerId": "cust-demo-2",
+      "customerName": "Zainab Tariq",
+      "customerPhone": "0321-5550192",
+      "items": [
+        {
+          "menuItemId": "drink-ruby-hot-choc",
+          "name": "Ruby Berry Pink Hot Chocolate",
+          "quantity": 1,
+          "unitPricePkr": 1150,
+          "costPkr": 410,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Hot",
+            "sugarLevel": "75% Standard",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": []
+          }
+        }
+      ],
+      "subtotalPkr": 1150,
+      "discountPkr": 0,
+      "deliveryFeePkr": 120,
+      "totalPkr": 1270,
+      "totalCostPkr": 410,
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 0,
+      "paymentMethod": "online_card",
+      "paymentStatus": "refunded",
+      "status": "cancelled",
+      "assignedEmployeeId": "emp-bar-2",
+      "assignedEmployeeName": "Daniyal Ahmed",
+      "cancellationRequested": true,
+      "cancellationReason": "Changed mind before brewing started",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.8532,
+          "lng": 67.0185,
+          "label": "Saddar"
+        },
+        "cityZone": "Saddar & I.I. Chundrigar",
+        "address": "Office 9, Clifton/Saddar Link Road",
+        "locationSharingEnabled": false,
+        "routeProgress": 0,
+        "distanceKm": 2.6,
+        "estimatedMinutes": 14
+      },
+      "createdAt": "2026-11-23T13:19:08.134Z",
+      "updatedAt": "2026-11-23T14:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1007",
+      "orderNumber": "GG-1007",
+      "customerId": "cust-demo-1",
+      "customerName": "Ayesha Khan",
+      "customerPhone": "0300-5550101",
+      "items": [
+        {
+          "menuItemId": "drink-pink-unicorn",
+          "name": "Pink Unicorn Rose Cloud Latte",
+          "quantity": 3,
+          "unitPricePkr": 980,
+          "costPkr": 310,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Iced",
+            "sugarLevel": "75% Standard",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": [
+              "Pink Cloud Foam"
+            ]
+          }
+        },
+        {
+          "menuItemId": "drink-lychee-lavender-ade",
+          "name": "Lychee Lavender Sparkle Ade",
+          "quantity": 2,
+          "unitPricePkr": 790,
+          "costPkr": 215,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Iced",
+            "sugarLevel": "50% Half",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": []
+          }
+        }
+      ],
+      "subtotalPkr": 4520,
+      "discountPkr": 0,
+      "deliveryFeePkr": 0,
+      "totalPkr": 4520,
+      "totalCostPkr": 1360,
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 45,
+      "paymentMethod": "online_card",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "assignedEmployeeId": "emp-sup-1",
+      "assignedEmployeeName": "Usman Farooq",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.8138,
+          "lng": 67.03,
+          "label": "Phase 6 DHA"
+        },
+        "cityZone": "Clifton & Defence (DHA)",
+        "address": "House 14-B, Khayaban-e-Ittehad, Phase 6 DHA",
+        "riderId": "rider-2",
+        "riderName": "Saad Mahmood",
+        "riderLocation": {
+          "lat": 24.8138,
+          "lng": 67.03
+        },
+        "locationSharingEnabled": true,
+        "routeProgress": 100,
+        "distanceKm": 6.2,
+        "estimatedMinutes": 24,
+        "actualMinutes": 22,
+        "deliveredAt": "2026-11-19T09:19:08.134Z"
+      },
+      "createdAt": "2026-11-19T08:19:08.134Z",
+      "updatedAt": "2026-11-19T09:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "ord-demo-1008",
+      "orderNumber": "GG-1008",
+      "customerId": "cust-demo-2",
+      "customerName": "Zainab Tariq",
+      "customerPhone": "0321-5550192",
+      "items": [
+        {
+          "menuItemId": "drink-biscoff-mocha-shake",
+          "name": "Mocha Lotus Cream Shake",
+          "quantity": 2,
+          "unitPricePkr": 1240,
+          "costPkr": 420,
+          "customization": {
+            "size": "Regular (350ml)",
+            "temperature": "Iced",
+            "sugarLevel": "75% Standard",
+            "milk": "Whole Dairy",
+            "flavors": [],
+            "toppings": [
+              "Whipped Cream"
+            ]
+          }
+        }
+      ],
+      "subtotalPkr": 2480,
+      "discountPkr": 0,
+      "deliveryFeePkr": 120,
+      "totalPkr": 2600,
+      "totalCostPkr": 840,
+      "loyaltyPointsUsed": 0,
+      "loyaltyPointsEarned": 26,
+      "paymentMethod": "raast_wallet",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "assignedEmployeeId": "emp-bar-3",
+      "assignedEmployeeName": "Mehwish Javed",
+      "delivery": {
+        "dispatchHub": {
+          "lat": 24.8607,
+          "lng": 67.0011,
+          "label": "Online Cloud Dispatch Hub (No Walk-in Branch)"
+        },
+        "destination": {
+          "lat": 24.8719,
+          "lng": 67.0598,
+          "label": "PECHS"
+        },
+        "cityZone": "PECHS & Bahadurabad",
+        "address": "Plot 21, Bahadurabad Main Chowrangi",
+        "riderId": "rider-1",
+        "riderName": "Kamran Ali",
+        "riderLocation": {
+          "lat": 24.8719,
+          "lng": 67.0598
+        },
+        "locationSharingEnabled": true,
+        "routeProgress": 100,
+        "distanceKm": 4.8,
+        "estimatedMinutes": 19,
+        "actualMinutes": 17,
+        "deliveredAt": "2026-11-11T21:19:08.134Z"
+      },
+      "createdAt": "2026-11-11T20:19:08.134Z",
+      "updatedAt": "2026-11-11T21:19:08.134Z",
+      "isDemoData": true
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-1",
+      "name": "Indus Specialty Roasters",
+      "contactPerson": "Tariq Mehmood",
+      "city": "Karachi",
+      "leadTimeDays": 2,
+      "reliabilityPct": 98,
+      "categories": [
+        "Coffee"
+      ]
+    },
+    {
+      "id": "sup-2",
+      "name": "Seoul Pantry Imports PK",
+      "contactPerson": "Min-Jae Park",
+      "city": "Karachi",
+      "leadTimeDays": 4,
+      "reliabilityPct": 95,
+      "categories": [
+        "Syrups & Purees",
+        "Toppings"
+      ]
+    },
+    {
+      "id": "sup-3",
+      "name": "Alpine Meadow Dairy & Oat Co.",
+      "contactPerson": "Farhan Sheikh",
+      "city": "Lahore",
+      "leadTimeDays": 1,
+      "reliabilityPct": 97,
+      "categories": [
+        "Milk"
+      ]
+    },
+    {
+      "id": "sup-4",
+      "name": "Cacao Atelier & EcoPack",
+      "contactPerson": "Nadia Hussain",
+      "city": "Karachi",
+      "leadTimeDays": 3,
+      "reliabilityPct": 96,
+      "categories": [
+        "Chocolate",
+        "Packaging"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv-1",
+      "name": "Single-Origin Arabica Espresso Beans",
+      "category": "Coffee",
+      "unit": "kg",
+      "currentStock": 18,
+      "reorderThreshold": 12,
+      "suggestedReorderQty": 25,
+      "unitCostPkr": 4200,
+      "supplierId": "sup-1",
+      "supplierName": "Indus Specialty Roasters",
+      "expiryDate": "2027-02-26",
+      "weeklyConsumption": 9.5,
+      "weeklyWastage": 0.3,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-2",
+      "name": "Barista Oat Milk (1L Cartons)",
+      "category": "Milk",
+      "unit": "liters",
+      "currentStock": 14,
+      "reorderThreshold": 20,
+      "suggestedReorderQty": 48,
+      "unitCostPkr": 640,
+      "supplierId": "sup-3",
+      "supplierName": "Alpine Meadow Dairy & Oat Co.",
+      "expiryDate": "2026-12-26",
+      "weeklyConsumption": 22,
+      "weeklyWastage": 0.8,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-3",
+      "name": "Fresh Whole Barista Milk (1L)",
+      "category": "Milk",
+      "unit": "liters",
+      "currentStock": 56,
+      "reorderThreshold": 30,
+      "suggestedReorderQty": 60,
+      "unitCostPkr": 260,
+      "supplierId": "sup-3",
+      "supplierName": "Alpine Meadow Dairy & Oat Co.",
+      "expiryDate": "2026-12-03",
+      "weeklyConsumption": 48,
+      "weeklyWastage": 2.1,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-4",
+      "name": "Korean Strawberry Rose Puree",
+      "category": "Syrups & Purees",
+      "unit": "bottles (1L)",
+      "currentStock": 7,
+      "reorderThreshold": 10,
+      "suggestedReorderQty": 20,
+      "unitCostPkr": 2150,
+      "supplierId": "sup-2",
+      "supplierName": "Seoul Pantry Imports PK",
+      "expiryDate": "2027-01-12",
+      "weeklyConsumption": 11,
+      "weeklyWastage": 0.4,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-5",
+      "name": "Purple Taro Ube & Lavender Concentrate",
+      "category": "Syrups & Purees",
+      "unit": "bottles (1L)",
+      "currentStock": 13,
+      "reorderThreshold": 8,
+      "suggestedReorderQty": 15,
+      "unitCostPkr": 2450,
+      "supplierId": "sup-2",
+      "supplierName": "Seoul Pantry Imports PK",
+      "expiryDate": "2027-01-27",
+      "weeklyConsumption": 6.5,
+      "weeklyWastage": 0.2,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-6",
+      "name": "70% Belgian Dark & Ruby Chocolate Callets",
+      "category": "Chocolate",
+      "unit": "kg",
+      "currentStock": 11,
+      "reorderThreshold": 8,
+      "suggestedReorderQty": 15,
+      "unitCostPkr": 4800,
+      "supplierId": "sup-4",
+      "supplierName": "Cacao Atelier & EcoPack",
+      "expiryDate": "2027-04-17",
+      "weeklyConsumption": 5.2,
+      "weeklyWastage": 0.1,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-7",
+      "name": "Brown Sugar Tapioca Boba Pearls",
+      "category": "Toppings",
+      "unit": "kg",
+      "currentStock": 5,
+      "reorderThreshold": 9,
+      "suggestedReorderQty": 18,
+      "unitCostPkr": 1550,
+      "supplierId": "sup-2",
+      "supplierName": "Seoul Pantry Imports PK",
+      "expiryDate": "2027-01-02",
+      "weeklyConsumption": 7.4,
+      "weeklyWastage": 0.9,
+      "isDemoData": true
+    },
+    {
+      "id": "inv-8",
+      "name": "Pastel Spill-Proof Cups, Lids & Sleeves",
+      "category": "Packaging",
+      "unit": "sets",
+      "currentStock": 420,
+      "reorderThreshold": 250,
+      "suggestedReorderQty": 1000,
+      "unitCostPkr": 48,
+      "supplierId": "sup-4",
+      "supplierName": "Cacao Atelier & EcoPack",
+      "expiryDate": "2027-11-28",
+      "weeklyConsumption": 240,
+      "weeklyWastage": 6,
+      "isDemoData": true
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-1",
+      "type": "revenue",
+      "category": "Order Sales",
+      "description": "Order GG-1001 Online Card Settlement",
+      "amountPkr": 3189,
+      "direction": "inflow",
+      "orderId": "ord-demo-1001",
+      "date": "2026-11-27T05:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-2",
+      "type": "revenue",
+      "category": "Order Sales",
+      "description": "Order GG-1004 Online Card Settlement",
+      "amountPkr": 2604,
+      "direction": "inflow",
+      "orderId": "ord-demo-1004",
+      "date": "2026-11-26T05:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-3",
+      "type": "revenue",
+      "category": "Order Sales",
+      "description": "Order GG-1005 COD Collected",
+      "amountPkr": 2360,
+      "direction": "inflow",
+      "orderId": "ord-demo-1005",
+      "date": "2026-11-25T00:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-4",
+      "type": "revenue",
+      "category": "Order Sales",
+      "description": "Order GG-1007 Online Card Settlement",
+      "amountPkr": 4520,
+      "direction": "inflow",
+      "orderId": "ord-demo-1007",
+      "date": "2026-11-19T09:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-5",
+      "type": "revenue",
+      "category": "Order Sales",
+      "description": "Order GG-1008 Raast Settlement",
+      "amountPkr": 2600,
+      "direction": "inflow",
+      "orderId": "ord-demo-1008",
+      "date": "2026-11-11T21:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-6",
+      "type": "cogs",
+      "category": "Ingredient Restock",
+      "description": "Weekly Arabica Beans, Oat Milk & Puree Batch",
+      "amountPkr": 4425,
+      "direction": "outflow",
+      "date": "2026-11-24T03:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-7",
+      "type": "marketing",
+      "category": "Paid Social & Creator Seeding",
+      "description": "UNICORN10 Instagram Reels Launch",
+      "amountPkr": 1850,
+      "direction": "outflow",
+      "date": "2026-11-23T03:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-8",
+      "type": "logistics",
+      "category": "Rider Fuel & Chill-Pack Maintenance",
+      "description": "Cloud Dispatch Rider Fleet Stipend",
+      "amountPkr": 1400,
+      "direction": "outflow",
+      "date": "2026-11-26T03:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "tx-9",
+      "type": "packaging",
+      "category": "Eco Packaging",
+      "description": "Pastel Unicorn Insulated Carrier Sleeves",
+      "amountPkr": 950,
+      "direction": "outflow",
+      "date": "2026-11-21T21:19:08.134Z",
+      "isDemoData": true
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "cmp-1",
+      "name": "Pink Unicorn Welcome Drop",
+      "promoCode": "UNICORN10",
+      "discountPct": 10,
+      "minOrderPkr": 900,
+      "channel": "Instagram & TikTok",
+      "status": "active",
+      "spendPkr": 18500,
+      "acquisitions": 142,
+      "redemptions": 96,
+      "revenueGeneratedPkr": 148200,
+      "isDemoData": true
+    },
+    {
+      "id": "cmp-2",
+      "name": "Lavender Cloud Late-Night Study",
+      "promoCode": "MOCHI15",
+      "discountPct": 15,
+      "minOrderPkr": 1500,
+      "channel": "Influencer Collab",
+      "status": "active",
+      "spendPkr": 24000,
+      "acquisitions": 118,
+      "redemptions": 64,
+      "revenueGeneratedPkr": 121600,
+      "isDemoData": true
+    },
+    {
+      "id": "cmp-3",
+      "name": "Peach Fizz Weekend Club",
+      "promoCode": "PEACH20",
+      "discountPct": 20,
+      "minOrderPkr": 2200,
+      "channel": "Loyalty App Push",
+      "status": "active",
+      "spendPkr": 9500,
+      "acquisitions": 68,
+      "redemptions": 41,
+      "revenueGeneratedPkr": 94300,
+      "isDemoData": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "orderId": "ord-demo-1001",
+      "customerId": "cust-demo-1",
+      "customerName": "Ayesha Khan",
+      "drinkName": "Pink Unicorn Rose Cloud Latte",
+      "rating": 5,
+      "comment": "The rose microfoam actually arrived intact and chilled! Mochi-Bot suggested 50% sugar with oat milk and it was spot-on.",
+      "type": "review",
+      "status": "resolved",
+      "createdAt": "2026-11-27T07:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "rev-2",
+      "orderId": "ord-demo-1004",
+      "customerId": "cust-demo-2",
+      "customerName": "Zainab Tariq",
+      "drinkName": "Seoul Einspänner Cloud Coffee",
+      "rating": 5,
+      "comment": "Best iced Einspänner in Karachi, and love that I can track the rider live without having to call.",
+      "type": "review",
+      "status": "resolved",
+      "createdAt": "2026-11-26T07:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "rev-3",
+      "orderId": "ord-demo-1005",
+      "customerId": "cust-demo-1",
+      "customerName": "Ayesha Khan",
+      "drinkName": "Blush Berry Uji Matcha Latte",
+      "rating": 4,
+      "comment": "Delicious matcha flavor, though delivery took 35 mins during evening rush in North Nazimabad.",
+      "type": "complaint",
+      "status": "acknowledged",
+      "createdAt": "2026-11-25T03:19:08.134Z",
+      "isDemoData": true
+    },
+    {
+      "id": "rev-4",
+      "customerId": "cust-demo-2",
+      "customerName": "Zainab Tariq",
+      "drinkName": "Menu Suggestion",
+      "rating": 5,
+      "comment": "Please add a Pistachio Rose Baklava Cold Foam Latte for winter!",
+      "type": "suggestion",
+      "status": "open",
+      "createdAt": "2026-11-27T15:19:08.134Z",
+      "isDemoData": true
+    }
+  ]
+}

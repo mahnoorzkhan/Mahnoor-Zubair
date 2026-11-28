@@ -1,0 +1,10 @@
+{
+  "name": "Remix Gulp \u0026 Giggle",
+  "description": "Gulp \u0026 Giggle — An online-only pink-unicorn Korean-inspired artisanal beverage platform with a 3D AI Robot Barista, live delivery route tracking, and an AI-powered PKR business management suite.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
